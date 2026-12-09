@@ -33,6 +33,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: ./packaging/build_macos.sh
+      - run: bash packaging/build_macos.sh
       - uses: actions/upload-artifact@v4
         with: {name: "instalador-${{ matrix.runner }}", path: "dist/*.dmg", retention-days: 3}
