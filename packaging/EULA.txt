@@ -1,0 +1,12 @@
+PALCO PDF - TERMOS DE USO (MINUTA: revisar antes de distribuir)
+
+1. O programa é fornecido "como está", sem garantias de qualquer tipo. Os autores
+   e licenciantes não respondem por danos decorrentes do uso, na máxima extensão
+   permitida em lei.
+2. O programa inclui componentes NDI(R) da Vizrt NDI AB. É proibido modificar,
+   descompilar, desmontar ou fazer engenharia reversa desses componentes. A Vizrt
+   NDI AB não oferece garantia nem assume responsabilidade perante o usuário final.
+3. O uso e a redistribuição devem respeitar as leis de exportação aplicáveis.
+4. Componentes de terceiros seguem as próprias licenças (ver LICENCAS.txt).
+
+NDI(R) é marca registrada da Vizrt NDI AB. https://ndi.video

@@ -1,0 +1,8 @@
+Componentes de terceiros
+- Qt / PySide6: LGPL v3 (bibliotecas dinâmicas, substituíveis) - https://www.qt.io/licensing
+- FFmpeg (incluído no Qt Multimedia): LGPL v2.1+ - https://ffmpeg.org/legal.html
+- PDFium / pypdfium2: BSD-3-Clause e Apache-2.0
+- python-pptx: MIT        - cyndilib: MIT        - NumPy: BSD-3-Clause
+- NDI(R) runtime: licença NDI SDK, Vizrt NDI AB - https://ndi.video
+Os textos completos acompanham cada pacote.
+NDI(R) é marca registrada da Vizrt NDI AB.
