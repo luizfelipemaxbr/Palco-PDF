@@ -1,11 +1,18 @@
-# Palco PDF
+# Palco PDF NDI
+
+Desenvolvido por [DG4 Labs](https://dg4labs.com.br).
 
 Apresentador de PDF e PowerPoint para transmissão ao vivo, com saída
 [NDI®](https://ndi.video). Inspirado na ideia do Pympress; código escrito do zero.
 
+## Gerar os instaladores
+
+**Pelo GitHub (sem instalar nada):** suba esta pasta para um repositório, abra
+*Actions > Instaladores > Run workflow* e baixe os arquivos em *Artifacts*.
+
 **No próprio computador** (Python 3.12 ou mais novo):
 - Windows: instale o [Inno Setup 6](https://jrsoftware.org/isdl.php) e execute `packaging\build_windows.bat`
-- macOS: execute `./packaging/build_macos.sh`
+- macOS: execute `bash packaging/build_macos.sh`
 
 Para só testar: `pip install -r requirements.txt` e `python main.py`.
 
@@ -37,7 +44,7 @@ Executar assim mesmo*. No macOS, libere em *Ajustes > Privacidade e Segurança*.
 
 Arrastar o mouse sobre o slide atual mostra um apontador laser na saída.
 
-**Controle remoto:** *Saídas > Controle remoto* mostra o endereço e o PIN. Funciona no
+**Controle remoto:** O botão *Controle remoto* mostra o endereço e o PIN. Funciona no
 navegador do celular e em Stream Deck via URL. A conexão não é criptografada: use só em
 rede de confiança.
 

@@ -10,14 +10,14 @@ from urllib.parse import parse_qs, urlsplit
 COMMANDS = ("next", "prev", "first", "last", "black", "freeze", "play", "stop", "timer", "reset")
 
 PAGE = """<!doctype html><html lang="pt-BR"><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Palco PDF</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Palco PDF NDI</title>
 <style>
 body{margin:0;padding:16px;background:#101215;color:#eee;font:18px system-ui}
 button,input{font:inherit;border:0;border-radius:12px;padding:18px;background:#272b31;color:#eee}
-.g{display:grid;grid-template-columns:1fr 1fr;gap:10px}.big{padding:40px;font-size:26px;background:#2f6fed}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:10px}.big{padding:40px;font-size:26px;background:#A81616}
 #n{white-space:pre-wrap;margin:14px 0}#s{text-align:center;font-size:24px}
 </style>
-<div id="login"><p>Digite o PIN mostrado no Palco PDF</p>
+<div id="login"><p>Digite o PIN mostrado no Palco PDF NDI</p>
 <input id="pin" inputmode="numeric" autocomplete="off"> <button onclick="save()">Entrar</button></div>
 <div id="app" hidden><p id="s"></p><div class="g">
 <button class="big" onclick="c('prev')">Anterior</button><button class="big" onclick="c('next')">Próximo</button>
