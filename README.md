@@ -3,11 +3,6 @@
 Apresentador de PDF e PowerPoint para transmissão ao vivo, com saída
 [NDI®](https://ndi.video). Inspirado na ideia do Pympress; código escrito do zero.
 
-## Gerar os instaladores
-
-**Pelo GitHub (sem instalar nada):** suba esta pasta para um repositório, abra
-*Actions > Instaladores > Run workflow* e baixe os arquivos em *Artifacts*.
-
 **No próprio computador** (Python 3.12 ou mais novo):
 - Windows: instale o [Inno Setup 6](https://jrsoftware.org/isdl.php) e execute `packaging\build_windows.bat`
 - macOS: execute `./packaging/build_macos.sh`
